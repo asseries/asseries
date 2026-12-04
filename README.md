@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Adxam Soataliyev (Asseries)
+# Adxam Soataliyev (Asseries)
 
 **Senior Flutter Developer · Mobile Engineer · On-device AI enthusiast**
 
