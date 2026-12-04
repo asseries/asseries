@@ -59,9 +59,9 @@ I build mobile and desktop applications with Flutter, and explore local AI workf
 - **BSc, Information Technology** — Tashkent University of Information Technologies, Fergana Branch (2018–2022)
 - Uzbek — Native · English — Elementary
 
-## GitHub Stats
+## GitHub
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=asseries&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=asseries&layout=compact&theme=radical)
+- [Browse my public repositories](https://github.com/asseries?tab=repositories)
+- [View my contribution activity](https://github.com/asseries?tab=overview&from=2025-12-01&to=2026-12-04)
 
 ---
