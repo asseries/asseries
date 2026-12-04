@@ -25,12 +25,9 @@ I build mobile and desktop applications with Flutter, and explore local AI workf
 
 ### Open source
 
-- **Cleaner Pro** — Flutter desktop utility for macOS and Windows to inspect developer caches, large and old files, browser cache, system junk and running processes. Includes Smart Scan and Game Mode.  
-  [Repository](https://github.com/asseries/cleaner_pro)
-- **Vocal Separator** — Offline-first Flutter audio studio for separating vocals and instrumentals with DSP, MDX-Net and Demucs options, synchronized stem playback, mixing and export. Includes a local AI music workflow.  
-  [Repository](https://github.com/asseries/vocal_separator)
-- **Office Reader** — Ad-free Flutter document reader for PDF, DOCX, XLSX, CSV and TXT files.  
-  [Repository](https://github.com/asseries/office_reader)
+- **[Cleaner Pro](https://github.com/asseries/cleaner_pro)** — Flutter desktop utility for macOS and Windows to inspect developer caches, large and old files, browser cache, system junk and running processes. Includes Smart Scan and Game Mode.
+- **[Vocal Separator](https://github.com/asseries/vocal_separator)** — Offline-first Flutter audio studio for separating vocals and instrumentals with DSP, MDX-Net and Demucs options, synchronized stem playback, mixing and export. Includes a local AI music workflow.
+- **[Office Reader](https://github.com/asseries/office_reader)** — Ad-free Flutter document reader for PDF, DOCX, XLSX, CSV and TXT files.
 - **[Flow Desk](https://github.com/asseries/flow-desk)** — Windows workspaces with compact tabs, split panels and a local virtual-desktop adapter.
 - **[animated_custom_appbar](https://pub.dev/packages/animated_custom_appbar)** — Customizable animated AppBar for Flutter apps.
 
